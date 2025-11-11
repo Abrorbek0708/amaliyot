@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Texnomart — Oshkatib Dizayn</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">texnomart<span>*</span></div>
+    <div class="catalog-btn">☰ Katalog</div>
+    <div class="search"><input type="text" class="search"></div>
+    <button id="cart-btn">🛒 Savat (<span id="cart-count">0</span>)</button>
+
+    <div class="div"><a href="kirish.html">kirish</a></div>
+  </div>
+  <nav class="nav">
+    <div>AKSIYALAR</div>
+    <div>1+1</div>
+    <div>Havo sovutgichlar</div>
+    <div>Smartfonlar</div>
+    <div>Televizorlar</div>
+    <div>Barcha kategoriyalar</div>
+    
+  </nav>
+</header>
+
+
+<div id="cart-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Sizning savatingiz</h2>
+    <div id="cart-items"></div>
+    
+    <button id="clear-cart">Savatni tozalash</button>
+  </div>
+</div>
+
+      
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide"><img src="https://mini-io-api.texnomart.uz/newcontent/slider/353/xAv9zeSr5NdTLAtVxLqpQibPdMIkwBNylsl0JafB.webp" alt="Rasm 1"></div>
+    <div class="swiper-slide"><img src="https://mini-io-api.texnomart.uz/newcontent/slider/347/yYmFXeGX6qjS4LaqXmDbDHznlrgSJwJH3Wqw3YQy.webp" alt="Rasm 2"></div>
+    <div class="swiper-slide"><img src="https://mini-io-api.texnomart.uz/newcontent/slider/390/HcDtbqJlW3doTELNXefoWht9jZ9C33j5Ujq4lHHr.webp" alt="Rasm 3"></div>
+    
+  </div>
+
+  <!-- Tugmalar -->
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+
+  <!-- Nuqtalar -->
+  <div class="swiper-pagination"></div>
+</div>
+
+
+
+
+
+
+<div class="category-slider">
+  <button class="arrow left">&#10094;</button>
+
+  <div class="category-track">
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/4/aa4237cb-9bc4-4941-8535-277ca7831f48.png" alt="">
+      <p>Смартфоны</p>
+    </div>
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/8/61521f46-27bb-4ba1-8fa7-34f3bc6e9530.png" alt="">
+      <p>konditsaner</p>
+    </div>
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/5/ade607e8-e08e-40a1-85c1-b291327fe412.png" alt="">
+      <p>Changyutgichlar</p>
+    </div>
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/7/74a09808-7198-496a-b704-158399923abd.png" alt="">
+      <p>Sovutgichlar</p>
+    </div>
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/22/1f3896fc-fbb9-4d2f-ac2e-17df4bf4959b.png" alt="">
+      <p>Noutbuklar</p>
+    </div>
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/9/e84d9227-6eef-4f6c-94f4-a26258c5d5a1.png" alt="">
+      <p>Televizorlar</p>
+    </div>
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/23/a206c805-83f1-4965-9da7-876b8124fcee.png" alt="">
+      <p>Kofemashinalar</p>
+    </div>
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/11/b9e70df6-9f7a-49aa-a5fc-7ebd8e517ab6.png" alt="">
+      <p>Kir yuvish mashinalari</p>
+    </div>
+    
+    <div class="category-card">
+      <img src="https://mini-io-api.texnomart.uz/catalog/special-category/10/d234e541-a133-4377-a68f-fbf28d5901b4.png" alt="">
+      <p>Kir yuvish mashinalari</p>
+    </div>
+    
+  </div>
+
+  <button class="arrow right">&#10095;</button>
+</div>
+
+
+  
+
+
+
+
+<div class="container"></div>
+
+
+
+
+<section class="app-section">
+  <div class="app-container">
+    <div class="app-image">
+      <img src="https://texnomart.uz/_nuxt/img/phone-min.f0f6444.png" alt="Ilova telefoni">
+    </div>
+    <div class="app-info">
+      <h1>Ilovani yuklang</h1>
+      <p>Haridlarni uyda chiqmagan holda mobil ilova orqali amalga oshiring!</p>
+
+      <div class="qr-section">
+        <img src="https://texnomart.uz/_nuxt/img/app-qr-code-2x.a7afd32.png" alt="QR kod" class="qr-code">
+        <div class="qr-text">
+          <p>QR kodni skanerlash va ilovani yuklab oling</p>
+        </div>
+      </div>
+
+      <div class="store-buttons">
+        <img src="https://texnomart.uz/_nuxt/img/googleplay-uz.cef911a.svg" alt="Google Play">
+        <img src="https://texnomart.uz/_nuxt/img/appstore-uz.6b05900.svg" alt="App Store">
+        <img src="https://texnomart.uz/_nuxt/img/appgallery-uz.cfa0554.svg" alt="App Gallery">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature">
+    <img src="https://texnomart.uz/_nuxt/img/diagram.8268449.svg" alt="">
+    <div>
+      <h3>Muddatli to‘lovga sotib olish</h3>
+      <p>Qulay bo‘lib to‘lash</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <img src="https://texnomart.uz/_nuxt/img/truck.771714e.svg" alt="">
+    <div>
+      <h3>Bepul yetkazib berish</h3>
+      <p>500 000 so‘mdan yuqori buyurtmalar uchun</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <img src="https://texnomart.uz/_nuxt/img/warranty.1819e8f.svg" alt="">
+    <div>
+      <h3>Mahsulotlar uchun kafolat</h3>
+      <p>Vakolatli ta’mirlash yoki almashtirish</p>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-left">
+      <h4>Savolingiz bormi? Qo‘ng‘iroq qiling</h4>
+      <p>+998 71 209 99 44</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h4>Kompaniya</h4>
+      <ul>
+        <li><a href="#">Yuridik shaxslar uchun</a></li>
+        <li><a href="#">Biz haqimizda</a></li>
+        <li><a href="#">Yangiliklar va bloglar</a></li>
+        <li><a href="#">IMEI ni tekshirish</a></li>
+        <li><a href="#">Texnomartda ishlash</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Ma'lumot</h4>
+      <ul>
+        <li><a href="#">Bepul yetkazib berish</a></li>
+        <li><a href="#">Xizmat ko‘rsatish markazlari</a></li>
+        <li><a href="#">Shaxsiy kabinet</a></li>
+        <li><a href="#">Aloqa raqamlari</a></li>
+        <li><a href="#">Ommaviy taklif shartnomasi</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Haridorga yordam</h4>
+      <ul>
+        <li><a href="#">Mahsulotni qaytarish</a></li>
+        <li><a href="#">Mahsulotlar uchun kafolat</a></li>
+        <li><a href="#">Do‘konlar manzillari</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-right">
+      <h4>Ilovani yuklab olish</h4>
+      <img src="https://texnomart.uz/_nuxt/img/qr_code_footer.dab20e5.png" alt="QR" class="qr">
+      <p>Yuklab olish uchun QR kodni skanerlash</p>
+
+      <div class="app-icons">
+        <img src="https://texnomart.uz/_nuxt/img/googleplay.2b150ef.svg" alt="Google Play">
+        <img src="https://texnomart.uz/_nuxt/img/appstore.c200a90.svg" alt="App Store">
+        <img src="https://texnomart.uz/_nuxt/img/appgallery.166b7d5.svg" alt="Huawei">
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>2016-2025 © texnomart.uz. Barcha huquqlar himoyalangan. 
+       <a href="#">ularni sotib olish shartlari</a> joriy sanaga amal qiladi.
+    </p>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script src="./js/app.js"></script>
+</body>
+</html>
